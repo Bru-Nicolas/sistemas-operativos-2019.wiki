@@ -1,3 +1,9 @@
+# Ediciones/Versiones
+
+![Ediciones Windows](https://github.com/Bru-Nicolas/sistemas-operativos-2019/blob/master/github/ver.PNG)
+
+#### **Link a la imagen:** https://github.com/Bru-Nicolas/sistemas-operativos-2019/blob/master/github/ver.PNG
+
 # Licencias 
 
 **A continuacion se detallan los terminos de la licencia de Windows Server 2019 (Actualizado deade el 1/8/2019)**
@@ -133,11 +139,6 @@ El cliente puede permitir el acceso a software de servidor que ejecute en cualqu
 ## 19 **Procesamiento de los Datos Personales; RGPD**
 
 *En la medida que Microsoft sea un procesador o subprocesador de datos personales en relación con un Producto de software, Microsoft adhiere a todos los clientes, a partir del 25 de mayo de 2018, a los compromisos (a) de la disposición “Procesamiento de los Datos Personales; RGPD” de la sección “Términos de Protección de los Datos” de los Términos de los Servicios Online y (b) de los Términos del Reglamento General de Protección de Datos de la Unión Europea que se encuentran en el Anexo 4 de los Términos de los Servicios Online.*
-
-# Ediciones De Windows
-
-![Ediciones Windows](https://github.com/Bru-Nicolas/sistemas-operativos-2019/blob/master/github/ver.PNG)
-**Link a la imagen:** https://github.com/Bru-Nicolas/sistemas-operativos-2019/blob/master/github/ver.PNG
 
 
 
