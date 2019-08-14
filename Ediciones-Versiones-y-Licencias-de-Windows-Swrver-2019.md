@@ -108,7 +108,7 @@ El cliente puede permitir el acceso a software de servidor que ejecute en cualqu
 
 ### 17.1 **Derecho de uso y distribución**
 
-**El código y los archivos de texto enumerados a continuación son “Código Distribuible”. **
+**El código y los archivos de texto enumerados a continuación son “Código Distribuible”**
 
 	• Archivos REDIST.TXT: El Cliente podrá copiar y distribuir la forma de código objeto del código especificado en los archivos REDIST.TXT files y OTHER-DIST.TXT, así como cualquier código marcado como “Bibliotecas de Silverlight”, “Bibliotecas de Cliente de Silverlight” y “Bibliotecas de Servidores” de Silverlight.
 	• Código de muestra, plantillas y estilos: El Cliente puede modificar, copiar y distribuir el código fuente y código objeto marcado como “muestra”, “plantilla”, “estilos simples” y “estilos sketch”.
